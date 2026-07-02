@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Eternal Recurrence">
+  <rect width="512" height="512" fill="#0e0e10" rx="96" />
+  <circle cx="256" cy="256" r="158" fill="none" stroke="#c9a227" stroke-width="28" />
+  <circle cx="256" cy="98" r="19" fill="#c9a227" />
+</svg>
